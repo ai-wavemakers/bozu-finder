@@ -1,4 +1,4 @@
-# Bozu Finder — 通用博主发现器
+# Creator Finder — 通用博主发现器
 
 帮用户在任何内容平台，找到任何城市/地区、任何领域、指定粉丝量级的博主/ influencers。
 
@@ -90,7 +90,7 @@
 3. 补充: 小红书网页版搜索→用户tab→手动收集
 ```
 
-**通用抓取脚本**: 仓库中的 `bozu_finder.py` 提供Twitter SSR抓取能力，并可作为其他SSR类型平台的模板。
+**通用抓取脚本**: 仓库中的 `creator_finder.py` 提供Twitter SSR抓取能力，并可作为其他SSR类型平台的模板。
 
 ### Step 4 — LLM智能筛选
 

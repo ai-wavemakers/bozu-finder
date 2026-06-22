@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Bozu Finder — 通用博主发现工具箱
+Creator Finder — 通用博主发现工具箱
 提供跨平台的数据抓取辅助能力。
 Claude 作为主引擎调用此脚本完成批量数据获取。
 """
@@ -299,14 +299,14 @@ def suggest_searches(platform, city, topic):
 
 def main():
     p = argparse.ArgumentParser(
-        description="Bozu Finder — 通用博主发现工具箱",
+        description="Creator Finder — 通用博主发现工具箱",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 示例:
-  python3 bozu_finder.py twitter --handles-file users.txt --min-followers 10000
-  python3 bozu_finder.py twitter --handles-file users.txt --city 杭州 --topic AI
-  python3 bozu_finder.py extract --url README.md --platform twitter
-  python3 bozu_finder.py search-suggest --platform 小红书 --city 上海 --topic 美妆
+  python3 creator_finder.py twitter --handles-file users.txt --min-followers 10000
+  python3 creator_finder.py twitter --handles-file users.txt --city 杭州 --topic AI
+  python3 creator_finder.py extract --url README.md --platform twitter
+  python3 creator_finder.py search-suggest --platform 小红书 --city 上海 --topic 美妆
         """
     )
 
@@ -350,7 +350,7 @@ def main():
             results = [match_score(r, city_kw, topic_kw) for r in results]
             results.sort(key=lambda x: (x["total_score"], x["followers"]), reverse=True)
 
-        out = args.output or f"/tmp/bozu_finder_twitter_{args.city or 'all'}_{args.topic or 'all'}.json"
+        out = args.output or f"/tmp/creator_finder_twitter_{args.city or 'all'}_{args.topic or 'all'}.json"
         print_report(results, "Twitter/X", args.city or "不限", args.topic or "不限", out)
 
     elif args.cmd == "extract":

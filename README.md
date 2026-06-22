@@ -1,10 +1,10 @@
-# Bozu Finder 🔍
+# Creator Finder 🔍
 
 > 通用跨平台博主发现器 — 一句话帮你在任何平台找到任何城市的任何领域博主
 
 ## 这是什么
 
-Bozu Finder 是一个 **Claude Code Skill**。你只需要说一句话：
+Creator Finder 是一个 **Claude Code Skill**。你只需要说一句话：
 
 - *"帮我找杭州的 AI Twitter 博主"*
 - *"小红书上海美妆博主有哪些"*
@@ -21,12 +21,12 @@ Claude 会自动执行一套 **5 步通用方法论**：解析需求 → 元搜�
 
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/YOUR_USERNAME/bozu-finder.git
+git clone https://github.com/YOUR_USERNAME/creator-finder.git
 
 # 2. 复制 Skill 到 Claude Code 配置目录
-mkdir -p ~/.claude/skills/bozu-finder
-cp SKILL.md ~/.claude/skills/bozu-finder/
-cp bozu_finder.py ~/.claude/skills/bozu-finder/
+mkdir -p ~/.claude/skills/creator-finder
+cp SKILL.md ~/.claude/skills/creator-finder/
+cp creator_finder.py ~/.claude/skills/creator-finder/
 ```
 
 ### 使用
@@ -41,17 +41,17 @@ Claude 会自动识别并执行完整流程。
 
 ### 命令行工具
 
-`bozu_finder.py` 也可以独立使用：
+`creator_finder.py` 也可以独立使用：
 
 ```bash
 # 从用户名列表批量抓取 Twitter 资料
-python3 bozu_finder.py twitter --handles-file users.txt --city 杭州 --topic AI
+python3 creator_finder.py twitter --handles-file users.txt --city 杭州 --topic AI
 
 # 从 GitHub README 提取用户名
-python3 bozu_finder.py extract --url https://github.com/xxx/awesome-list/README.md
+python3 creator_finder.py extract --url https://github.com/xxx/awesome-list/README.md
 
 # 生成 WebSearch 搜索建议
-python3 bozu_finder.py search-suggest --platform 小红书 --city 上海 --topic 美妆
+python3 creator_finder.py search-suggest --platform 小红书 --city 上海 --topic 美妆
 ```
 
 ## 工作原理
@@ -89,7 +89,7 @@ python3 bozu_finder.py search-suggest --platform 小红书 --city 上海 --topic
 
 ### 🏷️ 城市推断线索
 
-大多数博主不在主页写城市。Bozu Finder 用 LLM 从以下线索推断：
+大多数博主不在主页写城市。Creator Finder 用 LLM 从以下线索推断：
 
 | 线索类型 | 示例 |
 |---------|------|

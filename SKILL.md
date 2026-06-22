@@ -1,8 +1,34 @@
+---
+name: creator-finder
+description: 跨平台博主发现与筛选工具。在任何内容平台（Twitter/X、小红书、TikTok、YouTube、B站等）按城市/地区+领域+粉丝数找到目标博主。
+version: 1.0.0
+author: ai-wavemakers
+tags: [influencer-discovery, content-creator, blogger-finder, cross-platform, twitter, social-media]
+triggers:
+  - 找XX平台在XX城市的XX博主
+  - 有没有base XX城市的XX博主
+  - XX平台XX领域博主推荐
+tools:
+  - creator_finder.py
+  - web-search
+  - python-scraping
+platforms:
+  - twitter
+  - xiaohongshu
+  - tiktok
+  - youtube
+  - bilibili
+  - instagram
+  - douyin
+license: MIT
+repository: https://github.com/ai-wavemakers/creator-finder
+---
+
 # Creator Finder — 通用跨平台博主发现器
 
 一句话帮你在任何内容平台、找到任何城市/地区、任何领域的博主/influencers。
 
-**平台无关、Agent 无关。** 人类可以直接用，任何 AI Agent（Claude Code、Codex、Cursor、Copilot 等）也可以调用。核心是一个通用的 Python CLI 工具 + 一套方法论。
+**平台无关、Agent 无关。** 人类可以直接在终端用，任何 AI Agent（Claude Code、Codex、Cursor、Copilot 等）也可以调用。核心是一个通用 Python CLI 工具 + 一套公开方法论。
 
 ---
 
